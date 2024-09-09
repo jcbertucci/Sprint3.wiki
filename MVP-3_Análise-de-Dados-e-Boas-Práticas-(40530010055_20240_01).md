@@ -1,8 +1,11 @@
 # MVP 3_Análise de Dados e Boas Práticas (40530010055_20240_01)
 ## Análise de Churn de Clientes
 
+## Descrição do Problema
+Descrição do problema: O dataset contém dados de marketing com informações sobre compras de produtos alimentícios, como vinhos, carnes, frutas, peixes, entre outros, além de características demográficas dos clientes, como renda, número de filhos, nível de educação e estado civil.
+
 ## Objetivo
-Identificar os fatores que influenciam o churn e prever quais clientes têm maior probabilidade de cancelar suas assinaturas.
+O objetivo é explorar os dados para entender padrões de consumo e características que influenciam o gasto total dos clientes. Este é um problema de regressão supervisionada, onde o objetivo é prever o gasto total de um cliente (coluna MntTotal), com base em variáveis independentes, como renda (Income), número de filhos (Kidhome e Teenhome), entre outras.
 
 
 ### Nesta documentação você poderá navegar detalhadamente no pipeline,  terá acesso ao **Código Comentado**, ao  **Notebook** e **Código Completo**.<br>
