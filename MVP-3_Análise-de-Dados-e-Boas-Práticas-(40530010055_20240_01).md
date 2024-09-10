@@ -4,7 +4,7 @@
 O dataset contém dados de marketing com informações sobre compras de produtos alimentícios, como vinhos, carnes, frutas, peixes, entre outros, além de características demográficas dos clientes, como renda, número de filhos, nível de educação e estado civil.
 
 ## Objetivo Dataset
-As campanhas de marketing recentes não foram tão eficazes quanto se esperava. Eu preciso analisar o conjunto de dados para entender esse problema e propor soluções baseadas em dados.
+As campanhas de marketing recentes não foram tão eficazes quanto se esperava. É preciso analisar o conjunto de dados para entender esse problema e propor soluções baseadas em dados.
 
 ## Como fazer?
 Como fazer?
