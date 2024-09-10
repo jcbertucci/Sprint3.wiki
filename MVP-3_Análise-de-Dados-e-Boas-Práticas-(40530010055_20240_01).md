@@ -1,5 +1,4 @@
 # MVP 3_Análise de Dados e Boas Práticas (40530010055_20240_01)
-## Análise de Churn de Clientes
 
 ## Descrição Dataset
 O dataset contém dados de marketing com informações sobre compras de produtos alimentícios, como vinhos, carnes, frutas, peixes, entre outros, além de características demográficas dos clientes, como renda, número de filhos, nível de educação e estado civil.
