@@ -1,11 +1,39 @@
 # MVP 3_Análise de Dados e Boas Práticas (40530010055_20240_01)
 ## Análise de Churn de Clientes
 
-## Descrição do Problema
-Descrição do problema: O dataset contém dados de marketing com informações sobre compras de produtos alimentícios, como vinhos, carnes, frutas, peixes, entre outros, além de características demográficas dos clientes, como renda, número de filhos, nível de educação e estado civil.
+## Descrição Dataset
+O dataset contém dados de marketing com informações sobre compras de produtos alimentícios, como vinhos, carnes, frutas, peixes, entre outros, além de características demográficas dos clientes, como renda, número de filhos, nível de educação e estado civil.
 
-## Objetivo
-O objetivo é explorar os dados para entender padrões de consumo e características que influenciam o gasto total dos clientes. Este é um problema de regressão supervisionada, onde o objetivo é prever o gasto total de um cliente (coluna MntTotal), com base em variáveis independentes, como renda (Income), número de filhos (Kidhome e Teenhome), entre outras.
+## Objetivo Dataset
+As campanhas de marketing recentes não foram tão eficazes quanto se esperava. Eu preciso analisar o conjunto de dados para entender esse problema e propor soluções baseadas em dados.
+
+## Como fazer?
+Como fazer?
+O foco será explorar e analisar o comportamento dos clientes para entender os padrões que influenciam o sucesso ou fracasso das campanhas e o total de gastos dos consumidores. O processo será realizado em três fases principais:
+
+Análise Exploratória de Dados:
+
+Explorar o conjunto de dados para verificar padrões de consumo, gastos por categoria de produto e impacto de campanhas no comportamento de compras.
+Identificar variáveis que influenciam o sucesso das campanhas e o gasto total do cliente (MntTotal), como:
+Renda (Income).
+Número de filhos (Kidhome e Teenhome).
+Número de compras em diferentes canais (NumWebPurchases, NumStorePurchases, etc.).
+Verificar valores faltantes, outliers, e transformar variáveis quando necessário, para obter uma base de dados adequada para a análise.
+Modelagem Estatística e Regressão:
+
+Implementar um modelo de regressão supervisionada para prever o gasto total de um cliente (MntTotal) com base nas variáveis demográficas e de comportamento de compra.
+Utilizar testes estatísticos para verificar se campanhas de marketing específicas influenciam significativamente o comportamento de compra, por exemplo:
+Relação entre compras de ouro e conservadorismo dos clientes.
+Impacto do status marital e nível educacional no consumo de produtos específicos, como peixe.
+Avaliar o desempenho do modelo com métricas apropriadas (R², MSE, etc.) para entender quais fatores mais influenciam o gasto total.
+Proposição de Soluções Baseadas em Dados:
+
+Interpretar os resultados estatísticos e identificar fatores que afetam o sucesso das campanhas, como os canais de vendas mais utilizados, perfil de clientes mais responsivos às campanhas e categorias de produtos mais vendidas.
+Soluções sugeridas podem incluir:
+Foco em clientes de maior potencial de gasto (identificados pela renda ou perfil familiar).
+Ajuste nas estratégias de marketing para explorar produtos com melhor performance.
+Identificação de campanhas subótimas e sugestões de melhoria com base em dados demográficos e comportamento de compra.
+
 
 
 ### Nesta documentação você poderá navegar detalhadamente no pipeline,  terá acesso ao **Código Comentado**, ao  **Notebook** e **Código Completo**.<br>
